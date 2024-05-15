@@ -17,7 +17,7 @@
 
 
 ### Use cases: templates
-1. Use Case: Log In/Out
+* Use Case: Log In/Out
 Actors: Guides, Manager
 Brief Description: Guides and managers authenticate themselves to access their respective functionalities within the system.
 Preconditions: The user is at the login page.
