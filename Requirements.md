@@ -5,6 +5,8 @@
 4. Interaction features (likes, comments, ratings).
 5. Reporting and analytics for managers.
 
+***
+
 
 ### Non-Functional requirements:
 1. The site should be easy to navigate and use by individuals with no technical background, there should be options to add content.
