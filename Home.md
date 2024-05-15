@@ -1,4 +1,4 @@
-### Welcome to the special-education-jerusalem website! 
+### Welcome to the special-education-jerusalem website!
 
 ## created by: 
 * Mahmoud faroun
