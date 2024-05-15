@@ -1,9 +1,9 @@
 |  TIME(WEEK)   | Task ID       | Task Description                            | Task predecessors |                   |
 | ------------- | ------------- | ------------------------------------------- | ----------------- | ----------------- |
 | 1             | A             |    Requirement Gathering and Planning       |                   | Understanding requirements and analysis and User requirements exploration and analysis.                 |
-| 2 - 5         | B             |    Design and Prototyping                   |     A             |                   |        
-| 5 - 6         | C             |    Development and Implementation           |     B             |                   |        
-| 7             | D             |    Testing and Quality Assurance            |     C             |                   |        
-| 8             | E             |    Refinement and Feedback                  |     D             |                   |        
-| 9             | F             |    Deployment and User Training             |     E             |                   |        
-| 10            | G             |    Monitoring, Evaluation, and Fine-tuning  |     F             |                   |        
+| 2 - 5         | B             |    Design and Prototyping                   |     A             |  Design and template creation and Coding and programming              |        
+| 5 - 6         | C             |    Development and Implementation           |     B             |  Planning and development stage and Building content management infrastructure and Creating initial content           |        
+| 7             | D             |    Testing and Quality Assurance            |     C             |  Stability and performance testing and Developing content management and editing tools and Security and safety updates              |        
+| 8             | E             |    Refinement and Feedback                  |     D             |  Finalizing development and function implementation Unit testing and quality assurance and Design and improving user experience                 |        
+| 9             | F             |    Deployment and User Training             |     E             |  Publishing and uploading to server and User training preparation and Accessibility options testing                 |        
+| 10            | G             |    Monitoring, Evaluation, and Fine-tuning  |     F             |  Monitoring, validation, and improvements and Bug fixes and final enhancements                 |        
