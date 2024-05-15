@@ -1,0 +1,2 @@
+### Background
+The "Training and Supervision System for Special Education - Jerusalem" is an organization dedicated to enhancing the educational outcomes for children with special needs. It achieves this by training and equipping teachers with the necessary skills and knowledge to effectively teach and manage students with various special needs.
