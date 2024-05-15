@@ -19,7 +19,23 @@ Expected Impact of the new website
 2. **Increased Engagement:** By making the site more interactive, the project aims to foster a more active community of educators who are engaged and invested in their professional development.
 3. **Operational Efficiency:** Streamlined content management processes will reduce the time and effort required to maintain and update the website, thus lowering operational burdens.
 
+### System Interaction Overview: UML Use Cases
+1. Log In/Out
+2. Upload  and Edit Content
+3. Participate in Forum
+4. View Real-Time Updates and Usage Statistics
+5. Manage User Accounts and Permissions
+6. Manage Content
+7. Make and manage forum
+8. search 
+9. rating 
+10. Write Comment
 
+![image](https://github.com/mahmoudfiron/special-education-jerusalem/assets/119084999/09f22da9-38af-4bd9-b896-a820c5ac9e70)
+
+
+
+### 
 
 
 
