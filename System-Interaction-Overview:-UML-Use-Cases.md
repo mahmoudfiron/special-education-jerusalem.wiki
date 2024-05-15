@@ -34,6 +34,8 @@ Alternate Flows: Incorrect credentials: User re-enters data or resets password.
 Exception Flows : System cannot access the user database.
 
 
+***
+
 
 *  Use Case: Upload and Edit Content
 
@@ -50,6 +52,8 @@ Basic Flow: Guide\manager selects the upload option, Guide\manager  selects file
 Alternate Flows: File format/size not supported: Guide receives an error message and can choose another file.
 
 Exception Flows : Upload fails due to server error.
+
+***
 
 
 
@@ -70,6 +74,8 @@ Alternate Flows: User edits or deletes their post.
 Exception Flows : Forum is temporarily unavailable due to maintenance.
 
 
+***
+
 
 * Use Case: View Real-Time Updates and Usage Statistics
 
@@ -87,6 +93,8 @@ Alternate Flows: Statistics are not updated due to a delay in data processing.
 
 Exception Flows: System fails to retrieve data.
 
+
+***
 
 
 
@@ -109,6 +117,8 @@ Exception Flows: Database errors prevent account changes
 
 
 
+***
+
 *  Use Case: Manage Content
 
 Actor: Manager
@@ -128,6 +138,8 @@ Exception flow: System fails to update content.
 
 
 
+***
+
 * Use Case: make and manage forum
 
 Actor: Manager
@@ -143,6 +155,8 @@ Basic Flow: Manager reviews forum discussions, Manager moderates discussions by 
 Alternate Flows: Manager engages directly in discussions to provide guidance.
 
 Exception Flows: System fails to moderate posts as directed.
+
+***
 
 
 
@@ -163,6 +177,8 @@ Alternate Flows: No results found: System displays a "no results" message.
 Exception Flow: Search function is unavailable due to system maintenance.
 
 
+***
+
 
 
 * Use Case: Ratings
@@ -181,6 +197,8 @@ Alternate Flows: Content has no ratings: Display a message indicating there are 
 
 Exception Flow: System fails to load ratings due to a technical issue.
 
+
+***
 
 
 
