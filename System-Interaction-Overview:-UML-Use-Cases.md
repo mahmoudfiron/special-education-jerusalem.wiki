@@ -18,13 +18,21 @@
 
 ### Use cases: templates
 * Use Case: Log In/Out
+
 Actors: Guides, Manager
+
 Brief Description: Guides and managers authenticate themselves to access their respective functionalities within the system.
+
 Preconditions: The user is at the login page.
+
 Post conditions: The user is logged into the system (or logged out, if they were previously logged in).
+
 basic Flow: User enters username and password, System validates credentials, System grants/denies access based on validation, User logs out by selecting log out option.
+
 Alternate Flows: Incorrect credentials: User re-enters data or resets password.
+
 Exception Flows : System cannot access the user database.
+
 
 
 2. Use Case: Upload and Edit Content
