@@ -8,8 +8,7 @@
 
 
 1.front-end:
-User Interface: The interface where guides and teachers interact with the website. Built using HTML, CSS, JavaScript
-
+User Interface: The interface where guides and teachers interact with the website. Built using HTML, CSS, JavaScript.
 Accessibility Feature: Ensures the website is accessible to users with disabilities
 
 2.Back-end: 
