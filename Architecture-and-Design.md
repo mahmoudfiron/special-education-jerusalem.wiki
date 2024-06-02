@@ -14,7 +14,9 @@ Accessibility Feature: Ensures the website is accessible to users with disabilit
 
 ### Back-end: 
 Web Server: Handles HTTP requests and serves static content.
+
 Application Logic: Contains the business logic of the application, developed using frameworks like Python, Node.js, or PHP.
+
 Content Management System: A system that allows guides to manage educational materials.
 
 ### data base layer:
