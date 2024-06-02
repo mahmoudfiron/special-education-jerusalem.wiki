@@ -7,7 +7,7 @@
 ![architecture Diagram](https://github.com/mahmoudfiron/special-education-jerusalem/assets/119084999/8b417822-4558-4f6e-a605-8a4dec97bb56)
 
 
-`front-end:`
+# front-end:
 User Interface: The interface where guides and teachers interact with the website. Built using HTML, CSS, JavaScript
 Accessibility Feature: Ensures the website is accessible to users with disabilities
 
