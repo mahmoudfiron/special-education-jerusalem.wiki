@@ -1,2 +1,2 @@
-|  TIME(WEEK)   | Task ID       | Task Description                            | Task predecessors |                   |
-| ------------- | ------------- | ------------------------------------------- | ----------------- | ----------------- |
+|    Test ID    | Test Description | Pre-Condition |    Test steps     | Test Data (inputs) | Expected Results | Actual Results  | Pass/Fail |
+| ------------- | ---------------- | --------------| ----------------- | ------------------ | ---------------- | --------------- | --------- |
