@@ -5,5 +5,4 @@
 |       3       | Weak team Skills                        | Medium      | High    | Conduct a thorough skills assessment of all team members to identify gaps in knowledge and expertise early in the project. Agree on a team leader, work together in one room face to face.   |        
 |       4       | Client-Team Communication Misalignment  | Medium      | High    | Do a lot of meetings (as much as needed), communicate via e-mail or phone or zoom. Ensure that everything is documented and signed by the client to confirm and agree.|        
 |       5       | Overcommitment During Academic Semester | High        | Medium  | Implement a flexible work plan that allows team members to contribute more during lighter academic periods and less during exam or assignment-heavy times. Establish a routine of regular check-ins to assess workload and project progress.|        
-|       6       |                                         |             |         |                   |        
-|       7       |                                         |             |         |                   |        
+       
