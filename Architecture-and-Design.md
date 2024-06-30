@@ -54,8 +54,7 @@ upload:users can upload content
 
 # Database ERD desgin:
 
-![DataBase ERD](https://github.com/mahmoudfiron/special-education-jerusalem/assets/119084999/48908e4f-a9cc-4878-864c-8f920172337b)
-
+![image](https://github.com/mahmoudfiron/special-education-jerusalem/assets/119084999/33307d70-db7f-46e5-a701-ae5bc59dd099)
 
 
 # Class Diagram:
