@@ -4,30 +4,8 @@
 
 # Architecture diagram:
 
-![architecture Diagram](https://github.com/mahmoudfiron/special-education-jerusalem/assets/119084999/8b417822-4558-4f6e-a605-8a4dec97bb56)
-
-
-### front-end:
-User Interface: The interface where guides and teachers interact with the website. Built using HTML, CSS, JavaScript.
-
-Accessibility Feature: Ensures the website is accessible to users with disabilities
-
-### Back-end: 
-Web Server: Handles HTTP requests and serves static content.
-
-Application Logic: Contains the business logic of the application, developed using frameworks like Node.js.
-
-Content Management System: A system that allows guides to manage educational materials.
-
-### data base layer:
-User Database: Stores user information and authentication details, using databases like MySQL.
-
-Content Database: Stores educational materials like ratings, content and users.
-
-# Layers Diagram:
-
-
 ![image](https://github.com/mahmoudfiron/special-education-jerusalem/assets/119084999/c60a8c78-0583-497c-9ab2-3a902ed3a850)
+
 1. Client Layer:
 Guides: Users who upload and manage educational content.
 Regular Users: Users who access with the educational content.
