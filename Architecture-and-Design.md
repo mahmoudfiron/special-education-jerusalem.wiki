@@ -27,8 +27,7 @@ Content Database: Stores educational materials like ratings, content and users.
 # Layers Diagram:
 
 
-![Screenshot 2024-06-02 214002](https://github.com/mahmoudfiron/special-education-jerusalem/assets/119084999/78e28050-9f3a-4d7d-bea0-b2a9103920ff)
-
+![image](https://github.com/mahmoudfiron/special-education-jerusalem/assets/119084999/c60a8c78-0583-497c-9ab2-3a902ed3a850)
 1. Client Layer:
 Guides: Users who upload and manage educational content.
 Regular Users: Users who access with the educational content.
