@@ -15,14 +15,14 @@ Accessibility Feature: Ensures the website is accessible to users with disabilit
 ### Back-end: 
 Web Server: Handles HTTP requests and serves static content.
 
-Application Logic: Contains the business logic of the application, developed using frameworks like Python, Node.js, or PHP.
+Application Logic: Contains the business logic of the application, developed using frameworks like Node.js.
 
 Content Management System: A system that allows guides to manage educational materials.
 
 ### data base layer:
 User Database: Stores user information and authentication details, using databases like MySQL.
 
-Content Database: Stores educational materials, comments, likes, and ratings, using NOSQL
+Content Database: Stores educational materials like ratings, content and users.
 
 # Layers Diagram:
 
@@ -31,7 +31,8 @@ Content Database: Stores educational materials, comments, likes, and ratings, u
 
 1. Client Layer:
 Guides: Users who upload and manage educational content.
-Teachers: Users who access and interact with the educational content.
+Regular Users: Users who access with the educational content.
+Admin: Users who can control all the website content.
 
 2. Access Layer:
 Web Browsers: Google Chrome, Microsoft Edge
@@ -39,17 +40,16 @@ Service Interface: RESTful APIs that allow communication between the client and 
 
 3. Service Layer:
 Content Management Service: Handles uploading, editing, and organizing educational materials.
-User Interaction Service: Manages likes, comments, and ratings.
+User Interaction Service: See content, ratings, and option to sign up.
 
 4. Database Server Layer:
 MYSQL: (for structured data like user profiles, content metadata)
-NoSQL Database: (for unstructured data like comments, ratings)
+NoSQL Database: (for unstructured data ratings)
 
 5. Data Input Layer:
 Ratings: Users can rate educational materials.
-Likes: Users can like content.
-Comments: Users can comment on educational materials. 
-upload:users can upload content
+upload: Guides can upload content
+Sign up/in: everyone can sign up or log in. 
 
 
 # Database ERD desgin:
