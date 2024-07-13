@@ -9,15 +9,13 @@ The primary goal of this project is to develop a new, more efficient, and user-f
 
 ### Key Features of the New Website:
 1. **Enhanced Content Management:** Allows guides to easily upload, modify, and manage educational materials without needing technical expertise.
-2. **Interactive Elements:** Introduces features like comments, ratings, and likes to increase user engagement and feedback on the educational content.
+2. **Interactive Elements:** Introduces features like ratings, and and feedback on the educational content.
 3. **Accessibility and Ease of Use:** Ensures that the website is navigable without login requirements for teachers, making it readily accessible to all users.
-4. **Real-time Analytics:** Provides managers with tools to monitor site activity, including user engagement and content effectiveness, enabling data-driven decisions.
 
 ### 
 Expected Impact of the new website
 1. **Improved Educational Resources:** The website will provide better support for teachers by offering more accessible and higher quality educational materials.
-2. **Increased Engagement:** By making the site more interactive, the project aims to foster a more active community of educators who are engaged and invested in their professional development.
-3. **Operational Efficiency:** Streamlined content management processes will reduce the time and effort required to maintain and update the website, thus lowering operational burdens.
+2. **Operational Efficiency:** Streamlined content management processes will reduce the time and effort required to maintain and update the website, thus lowering operational burdens.
 
 
 
