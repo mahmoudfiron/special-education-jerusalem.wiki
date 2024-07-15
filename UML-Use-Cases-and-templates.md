@@ -7,7 +7,6 @@
 6. Edit Content
 7. Delete Content
 8. search 
-9. rating 
 
 
 
@@ -16,144 +15,184 @@
 
 
 ### Use cases: templates
-* Use Case: Log In/Out
+Actors: Guides
 
-Actors: Guides, Manager
-
-Brief Description: Guides and managers authenticate themselves to access their respective functionalities within the system.
+Brief Description: Guides authenticate themselves to access their respective functionalities within the system.
 
 Preconditions: The user is at the login page.
 
-Post conditions: The user is logged into the system (or logged out, if they were previously logged in).
+Postconditions: The user is logged into the system (or logged out, if they were previously logged in).
 
-basic Flow: User enters username and password, System validates credentials, System grants/denies access based on validation, User logs out by selecting log out option.
+Basic Flow:
 
-Alternate Flows: Incorrect credentials: User re-enters data or resets password.
+User enters username and password.
+System validates credentials.
+System grants/denies access based on validation.
+User logs out by selecting log out option.
+Alternate Flows:
 
-Exception Flows : System cannot access the user database.
+Incorrect credentials: User re-enters data or resets password.
+Exception Flows:
 
-
-***
-
-
-*  Use Case: Upload and Edit Content
-
-Actor: Guides, mangers
-
-Brief Description: Guides and managers upload educational content to designated areas of the website.
-
-Preconditions: Guide\manager is logged in and has permissions to upload.
-
-Post conditions: Content is available on the website.
-
-Basic Flow: Guide\manager selects the upload option, Guide\manager  selects file to upload, System checks file for compliance with format and size, System uploads file to server, System displays success message.
-
-Alternate Flows: File format/size not supported: Guide receives an error message and can choose another file.
-
-Exception Flows : Upload fails due to server error.
-
-***
-
-
-
-* Use Case: Participate in Forum
-
-Actors: (all actors) Guides, Teachers, managers
-
-Description: actors participate in discussions in the forum by posting, responding to posts, or reading discussions.
-
-Preconditions: Actor must be in the web or the system
-
-Post conditions: Forum displays the new or updated posts.
-
-Basic Flow: User navigates to the forum, User selects a topic or starts a new one, User writes a post or response and submits it, System updates the forum with the new content.
-
-Alternate Flows: User edits or deletes their post.
-
-Exception Flows : Forum is temporarily unavailable due to maintenance.
+System cannot access the user database.
 
 
 ***
 
 
-* Use Case: View Real-Time Updates and Usage Statistics
+*  Use Case: Upload Content
+Actors: Guides
 
-Actor: Manager
+Brief Description: Guides upload educational content to designated areas of the website.
 
-Description: Managers view real-time statistics related to website usage.
+Preconditions: Guide is logged in and has permissions to upload.
 
-Preconditions: Manager is logged in.
+Postconditions: Content is available on the website.
 
-Post conditions: Manager has accessed the required statistics.
+Basic Flow:
 
-Basic Flow: Manager navigates to the statistics dashboard, System displays various statistics such as user engagement, content popularity, etc.
+Guide selects the upload option.
+Guide selects file to upload.
+System checks file for compliance with format and size.
+System uploads file to server.
+System displays success message.
+Alternate Flows:
 
-Alternate Flows: Statistics are not updated due to a delay in data processing.
+File format/size not supported: Guide receives an error message and can choose another file.
+Exception Flows:
 
-Exception Flows: System fails to retrieve data.
+Upload fails due to server error.
+
+***
+Use Case: Rate the Organization
+Actors: Guides
+
+Brief Description: Guides provide ratings for the organization based on their experiences.
+
+Preconditions: Guide is logged in.
+
+Postconditions: The rating is recorded and reflected in the organization's overall rating.
+
+Basic Flow:
+
+Guide navigates to the rating section.
+Guide selects a rating value.
+Guide submits the rating.
+System updates the organization's rating.
+Alternate Flows:
+
+Guide changes the rating: Guide can update their rating.
+Exception Flows:
+
+System fails to record the rating due to a technical issue.
+
+
 
 
 ***
+Use Case: Like/Dislike Post
+Actors: Guides, Users
 
+Brief Description: Guides and users like or dislike posts on the website.
 
+Preconditions: User is viewing a post.
 
-* Use Case: Manage User Accounts and Permissions
+Postconditions: The like or dislike is recorded and reflected on the post.
 
-Actor: Manager
+Basic Flow:
 
-Description: Managers create, modify, and delete user accounts and set permissions for guides.
+User views a post.
+User selects the like or dislike button.
+System updates the like/dislike count on the post.
+Alternate Flows:
 
-Preconditions: Manager is logged in with administrative rights.
+User changes their mind: User can toggle their like/dislike.
+Exception Flows:
 
-Post conditions: User accounts are updated according to manager actions.
-
-Basic Flow: Manager accesses the user management interface, Manager selects an action (create, modify, delete) regarding a user account, System updates the account as directed, System confirms the update to the manager.
-
-Alternative Flows: Manager reverses a change.
-
-Exception Flows: Database errors prevent account changes
-
-
-
-
-***
-
-*  Use Case: Manage Content
-
-Actor: Manager
-
-Description: Managers oversee all content posted by guides, modifying, or removing content as necessary.
-
-Preconditions: Manager is logged in with content management rights.
-
-Post conditions: Content across the site is accurate and appropriate.
-
-Basic Flow: Manager reviews content posted by guides, Manager edits or removes content not meeting standards, System updates the changes, System logs the changes made by the manager.
-
-Alternate Flows: Manager restores previously edited or removed content.
-
-Exception flow: System fails to update content.
+System fails to update the like/dislike count due to a technical issue.
 
 
 
 
 ***
 
-* Use Case: make and manage forum
+Use Case: Contact
+Actors: Guides, Users
 
-Actor: Manager
+Brief Description: Guides and users can contact the organization for support or inquiries.
 
-Description: Managers oversee the forum to ensure discussions adhere to community guidelines and are constructive.
+Preconditions: User is on the contact page.
 
-Preconditions: Manager is logged in.
+Postconditions: The message is sent to the organization.
 
-Post conditions: Forum maintains a healthy and constructive environment.
+Basic Flow:
 
-Basic Flow: Manager reviews forum discussions, Manager moderates discussions by removing inappropriate posts or flagging them for review, System updates the forum based on manager actions.
+User navigates to the contact page.
+User fills out the contact form.
+User submits the form.
+System sends the message to the organization.
+Alternate Flows:
 
-Alternate Flows: Manager engages directly in discussions to provide guidance.
+User cancels the message: User can choose not to send the message.
+Exception Flows:
 
-Exception Flows: System fails to moderate posts as directed.
+System fails to send the message due to a technical issue.
+
+
+
+
+***
+Use Case: Edit Content
+Actors: Guides
+
+Brief Description: Guides edit existing educational content on the website.
+
+Preconditions: Guide is logged in and has permissions to edit content.
+
+Postconditions: The edited content is updated on the website.
+
+Basic Flow:
+
+Guide navigates to the content they wish to edit.
+Guide selects the edit option.
+Guide makes changes to the content.
+Guide saves the changes.
+System updates the content and displays a success message.
+Alternate Flows:
+
+Guide cancels the edit: Guide can choose not to save the changes.
+Exception Flows:
+
+System fails to save the changes due to a technical issue.
+
+
+
+
+
+***
+
+Use Case: Delete Content
+Actors: Guides
+
+Brief Description: Guides delete existing educational content from the website.
+
+Preconditions: Guide is logged in and has permissions to delete content.
+
+Postconditions: The content is removed from the website.
+
+Basic Flow:
+
+Guide navigates to the content they wish to delete.
+Guide selects the delete option.
+System prompts for confirmation.
+Guide confirms the deletion.
+System deletes the content and displays a success message.
+Alternate Flows:
+
+Guide cancels the deletion: Guide can choose not to delete the content.
+Exception Flows:
+
+System fails to delete the content due to a technical issue.
 
 ***
 
@@ -161,61 +200,28 @@ Exception Flows: System fails to moderate posts as directed.
 
 
 * Use Case: Search
-Actors: Guide, Teachers, manager
+Actors: Guides, Users
 
-Description: Users search for specific content or topics within the website.
+Brief Description: Users search for specific content or topics within the website.
 
 Preconditions: User is on the website with search functionality accessible.
 
-Post conditions: Search results are displayed based on the query.
+Postconditions: Search results are displayed based on the query.
 
-Basic Flow: User inputs search criteria into the search bar, System processes the search query, System retrieves and displays matching results, User views the results.
+Basic Flow:
 
-Alternate Flows: No results found: System displays a "no results" message.
+User inputs search criteria into the search bar.
+System processes the search query.
+System retrieves and displays matching results.
+User views the results.
+Alternate Flows:
 
-Exception Flow: Search function is unavailable due to system maintenance.
+No results found: System displays a "no results" message.
+Exception Flows:
 
-
-***
-
-
-
-* Use Case: Ratings
-
-Actors: Teachers
-
-Description: Actors check the ratings of specific content to gauge its quality and relevance.
-
-Preconditions: Content with rating functionality is available.
-
-Post conditions: User views the ratings of the content.
-
-Basic Flow: User navigates to a content item, System displays the content along with its ratings, User reviews the ratings.
-
-Alternate Flows: Content has no ratings: Display a message indicating there are no ratings yet.
-
-Exception Flow: System fails to load ratings due to a technical issue.
-
+Search function is unavailable due to system maintenance.
 
 ***
-
-
-
-* Use Case: Write Comment
-Actors: Guide, Teachers, manager
-
-Description: Users write and post comments on content to provide feedback or engage in discussions.
-
-Preconditions: User is viewing content that allows comments.
-
-Post conditions: Comment is posted and visible to other users.
-
-Basic Flow: User selects the option to comment on a piece of content, User enters their comment in the provided text area, User submits the comment, System publishes the comment below the content.
-
-Alternate Flows: User decides to cancel the comment before posting.
-
-Exception Flow: Comment fails to post due to network issues.
-
 
 
 
