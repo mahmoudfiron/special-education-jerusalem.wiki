@@ -15,7 +15,9 @@
 
 
 ### Use cases: templates
-Actors: Guides
+
+Use Case: Log In/Out
+Actors: Guides, users
 
 Brief Description: Guides authenticate themselves to access their respective functionalities within the system.
 
@@ -65,7 +67,7 @@ Upload fails due to server error.
 
 ***
 Use Case: Rate the Organization
-Actors: Guides
+Actors: Users
 
 Brief Description: Guides provide ratings for the organization based on their experiences.
 
@@ -117,7 +119,7 @@ System fails to update the like/dislike count due to a technical issue.
 ***
 
 Use Case: Contact
-Actors: Guides, Users
+Actors: Users
 
 Brief Description: Guides and users can contact the organization for support or inquiries.
 
