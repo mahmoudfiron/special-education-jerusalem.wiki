@@ -1,14 +1,14 @@
 ### Use Cases
 1. Log In/Out
-2. Upload  and Edit Content
-3. Participate in Forum
-4. View Real-Time Updates and Usage Statistics
-5. Manage User Accounts and Permissions
-6. Manage Content
-7. Make and manage forum
+2. Upload Content
+3. Rate the organization.
+4. Like / Dislike post.
+5. Contact.
+6. Edit Content
+7. Delete Content
 8. search 
 9. rating 
-10. Write Comment
+
 
 
 
