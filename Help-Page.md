@@ -3,146 +3,66 @@
 Welcome to the Special Education System in Jerusalem. This page will provide you with explanations of the various functions and capabilities of the system and how to use them.
 
 
+### הקדמה
+## מטרה
+המטרה העיקרית של המערכת היא לשפר את החינוך וההדרכה של תלמידים עם צרכים מיוחדים בירושלים. המערכת מאפשרת למדריכים ולמנהלים לספק תמיכה חינוכית מותאמת אישית ולנהל תכנים בצורה יעילה ומתקדמת.
+## קהל היעד
+המערכת מיועדת למדריכים, מורים, ומנהלים המעורבים בחינוך והדרכה של תלמידים עם צרכים מיוחדים. המדריכים אחראים על העלאת תכנים וניהול הפורומים, המורים יכולים לצפות ולהשתמש בתכנים ללא צורך בהתחברות, והמנהלנים יכולים לנהל משתמשים, לצפות בסטטיסטיקות ולנהל הרשאות.
+
+### דרישות מערכת
+
+##דרישות תוכנה
+דפדפן אינטרנט מעודכן (Google Chrome, Mozilla Firefox, Microsoft Edge).
+חיבור לאינטרנט במהירות של לפחות 5Mbps.
+
+### הוראות התקנה
+specialeducation.org
+
+###הוראות למשתמש 
+##שימוש צעד אחר צעד לעל מסך שדרוש תחזוקה
+
+
+
+## ניהול הרשאות
+ניהול הרשאות
+התחברו למערכת כמנהל.
+עברו לתפריט "ניהול משתמשים".
+בחרו משתמש מהרשימה ובצעו את השינויים הנדרשים בהרשאותיו (יצירה, עריכה, מחיקה).
+שמרו את השינויים.
+
+##צעד אחר צעד למשתמשים אחרים
+
+צעד אחר צעד למשתמשים 
+התחברו למערכת באמצעות שם משתמש וסיסמה.
+עברו לתפריט הראשי ובחרו באפשרות המתאימה (לדוגמה: "פורום").
+כתבו פוסט או תגובה ולחצו על "שלח".
+עקבו אחרי הפורום לצפייה בתגובות נוספות.
+
+
+
+צעד אחר צעד למדריכים
+התחברו למערכת באמצעות שם משתמש וסיסמה.
+עברו לתפריט הראשי ובחרו באפשרות המתאימה (לדוגמה: "פורום").
+כתבו פוסט או תגובה ולחצו על "שלח".
+עקבו אחרי הפורום לצפייה בתגובות נוספות.
+
+
+### שאלות נפוצות ופתרון בעיות 
+
+כיצד ניתן לאפס סיסמה?
+ לחצו על "שכחתי סיסמה" במסך ההתחברות ועקבו אחרי ההוראות.
+
+המערכת לא נטענת כראוי. מה לעשות?
+ ודאו שיש לכם חיבור אינטרנט תקין ושהדפדפן מעודכן.
+
+
+כיצד ניתן להעלות תוכן חדש?
+ עברו לתפריט "ניהול תכנים", בחרו באפשרות "העלה תוכן" ועקבו אחרי ההוראות.
+
+### תמיכה 
+## פרטי קשר 
+דרך דף צור קשר בקישורים שימושים למטה
 
 
 
 
-
-## Log In/Out
-
-### General Description
-Users can log into the system using their username and password, and log out using the log out button.
-
-### Process
-1. Go to the login page.
-2. Enter your username and password.
-3. Click "Log In".
-4. To log out, click the "Log Out" button in the top right corner of the screen.
-
-### Common Errors
-- Incorrect username or password: Try entering the details again or resetting the password.
-- Issues accessing the user database: Try again later.
-
-## Upload and Edit Content
-
-### General Description
-Guides and managers can upload and edit educational content.
-
-### Process
-1. Log into the system with appropriate permissions.
-2. Click "Upload Content".
-3. Select a file to upload.
-4. Click "Upload".
-5. Edit the content as needed and click "Save".
-
-### Common Errors
-- Unsupported file format/size: Try uploading a different file.
-
-## Participate in Forum
-
-### General Description
-Users can participate in discussions in the forum by posting responses and reading discussions.
-
-### Process
-1. Go to the forum.
-2. Select a discussion topic or start a new one.
-3. Write a response and click "Submit".
-4. Read responses and discussions from other users.
-
-### Common Errors
-- Forum temporarily unavailable: Try again later.
-
-## View Real-Time Updates and Usage Statistics
-
-### General Description
-Managers can view real-time updates and various usage statistics.
-
-### Process
-1. Log into the system with manager permissions.
-2. Click "Statistics".
-3. View data on user engagement, content popularity, and more.
-
-### Common Errors
-- Delays in data updates: Try refreshing the page.
-
-## Manage User Accounts and Permissions
-
-### General Description
-Managers can create, modify, and delete user accounts and set permissions.
-
-### Process
-1. Log into the system with manager permissions.
-2. Click "Manage Users".
-3. Select an action (create, modify, delete).
-4. Update user details and click "Save".
-
-### Common Errors
-- Database errors: Try again later.
-
-## Manage Content
-
-### General Description
-Managers oversee all content uploaded by guides, and can edit or remove content as needed.
-
-### Process
-1. Log into the system with manager permissions.
-2. Click "Manage Content".
-3. Select the content to edit or remove.
-4. Make the necessary changes and click "Save".
-
-### Common Errors
-- Database errors: Try again later.
-
-## Create and Manage Forum
-
-### General Description
-Managers oversee the forum to ensure discussions adhere to community guidelines.
-
-### Process
-1. Log into the system with manager permissions.
-2. Click "Manage Forum".
-3. Review discussions and remove inappropriate posts.
-4. Use forum management tools to maintain order and organization.
-
-### Common Errors
-- Forum temporarily unavailable: Try again later.
-
-## Search
-
-### General Description
-Users can search for specific content or topics within the website.
-
-### Process
-1. Enter keywords in the search box.
-2. Click "Search".
-3. View search results and click on the desired item to view details.
-
-### Common Errors
-- No results found: Try searching with different keywords.
-- Search box unavailable: Try again later.
-
-## Ratings
-
-### General Description
-Users can rate content to assess its quality and relevance.
-
-### Process
-1. Go to the content page.
-2. View the content rating.
-3. Add your rating.
-
-### Common Errors
-- Rating not loading: Try refreshing the page.
-
-## Write Comment
-
-### General Description
-Users can write and post comments on content.
-
-### Process
-1. Go to the content page.
-2. Write your comment in the comment box.
-3. Click "Submit".
-
-### Common Errors
-- Comment not posted: Check your network connection and try again.
