@@ -1,9 +1,9 @@
 # Help Page for the Special Education System - Jerusalem
 
-Welcome to the Special Education System in Jerusalem. This page will provide you with explanations of the various functions and capabilities of the system and how to use them.
-
 
 ### הקדמה
+ברוכים הבאים למערכת החינוך המיוחד בירושלים. עמוד זה יספק לכם הסברים על הפונקציות והיכולות השונות של המערכת ואופן השימוש בהן.
+
 ## מטרה
 המטרה העיקרית של המערכת היא לשפר את החינוך וההדרכה של תלמידים עם צרכים מיוחדים בירושלים. המערכת מאפשרת למדריכים ולמנהלים לספק תמיכה חינוכית מותאמת אישית ולנהל תכנים בצורה יעילה ומתקדמת.
 ## קהל היעד
