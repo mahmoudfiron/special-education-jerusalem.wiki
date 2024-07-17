@@ -1,155 +1,155 @@
-# דף עזרה למערכת החינוך המיוחד - ירושלים
+# Help Page for the Special Education System - Jerusalem
 
-ברוכים הבאים למערכת החינוך המיוחד בירושלים. דף זה יספק לכם הסברים על הפונקציות והיכולות השונות של המערכת וכיצד להשתמש בהן.
+Welcome to the Special Education System in Jerusalem. This page will provide you with explanations of the various functions and capabilities of the system and how to use them.
 
-## תוכן העניינים
+## Table of Contents
 
-1. [כניסה ויציאה מהמערכת](#כניסה-ויציאה-מהמערכת)
-2. [העלאת ועריכת תוכן](#העלאת-ועריכת-תוכן)
-3. [השתתפות בפורום](#השתתפות-בפורום)
-4. [צפייה בעדכונים בזמן אמת וסטטיסטיקות](#צפייה-בעדכונים-בזמן-אמת-וסטטיסטיקות)
-5. [ניהול חשבונות משתמש והרשאות](#ניהול-חשבונות-משתמש-והרשאות)
-6. [ניהול תוכן](#ניהול-תוכן)
-7. [יצירה וניהול פורום](#יצירה-וניהול-פורום)
-8. [חיפוש](#חיפוש)
-9. [דירוגים](#דירוגים)
-10. [כתיבת תגובה](#כתיבת-תגובה)
+1. [Log In/Out](#log-inout)
+2. [Upload and Edit Content](#upload-and-edit-content)
+3. [Participate in Forum](#participate-in-forum)
+4. [View Real-Time Updates and Usage Statistics](#view-real-time-updates-and-usage-statistics)
+5. [Manage User Accounts and Permissions](#manage-user-accounts-and-permissions)
+6. [Manage Content](#manage-content)
+7. [Create and Manage Forum](#create-and-manage-forum)
+8. [Search](#search)
+9. [Ratings](#ratings)
+10. [Write Comment](#write-comment)
 
-## כניסה ויציאה מהמערכת
+## Log In/Out
 
-### תיאור כללי
-משתמשים יכולים להיכנס למערכת באמצעות שם משתמש וסיסמה, ולצאת מהמערכת באמצעות לחצן היציאה.
+### General Description
+Users can log into the system using their username and password, and log out using the log out button.
 
-### תהליך
-1. היכנסו לעמוד הכניסה.
-2. הזינו את שם המשתמש והסיסמה שלכם.
-3. לחצו על "כניסה".
-4. כדי לצאת, לחצו על לחצן "יציאה" בפינה העליונה של המסך.
+### Process
+1. Go to the login page.
+2. Enter your username and password.
+3. Click "Log In".
+4. To log out, click the "Log Out" button in the top right corner of the screen.
 
-### שגיאות נפוצות
-- שם משתמש או סיסמה שגויים: נסו להזין את הפרטים מחדש או לאפס את הסיסמה.
-- בעיות בגישה לבסיס הנתונים: נסו שוב מאוחר יותר.
+### Common Errors
+- Incorrect username or password: Try entering the details again or resetting the password.
+- Issues accessing the user database: Try again later.
 
-## העלאת ועריכת תוכן
+## Upload and Edit Content
 
-### תיאור כללי
-מדריכים ומנהלים יכולים להעלות תוכן חינוכי ולערוך אותו.
+### General Description
+Guides and managers can upload and edit educational content.
 
-### תהליך
-1. היכנסו למערכת עם הרשאות מתאימות.
-2. לחצו על "העלאת תוכן".
-3. בחרו קובץ להעלאה.
-4. לחצו על "העלה".
-5. ערכו את התוכן לפי הצורך ולחצו על "שמור".
+### Process
+1. Log into the system with appropriate permissions.
+2. Click "Upload Content".
+3. Select a file to upload.
+4. Click "Upload".
+5. Edit the content as needed and click "Save".
 
-### שגיאות נפוצות
-- קובץ בפורמט או בגודל לא נתמך: נסו להעלות קובץ אחר.
+### Common Errors
+- Unsupported file format/size: Try uploading a different file.
 
-## השתתפות בפורום
+## Participate in Forum
 
-### תיאור כללי
-משתמשים יכולים להשתתף בדיונים בפורום על ידי פרסום תגובות וקריאת דיונים.
+### General Description
+Users can participate in discussions in the forum by posting responses and reading discussions.
 
-### תהליך
-1. היכנסו לפורום.
-2. בחרו נושא לדיון או התחילו נושא חדש.
-3. כתבו תגובה ולחצו על "שלח".
-4. קראו תגובות ודיונים של משתמשים אחרים.
+### Process
+1. Go to the forum.
+2. Select a discussion topic or start a new one.
+3. Write a response and click "Submit".
+4. Read responses and discussions from other users.
 
-### שגיאות נפוצות
-- הפורום לא זמין זמנית: נסו שוב מאוחר יותר.
+### Common Errors
+- Forum temporarily unavailable: Try again later.
 
-## צפייה בעדכונים בזמן אמת וסטטיסטיקות
+## View Real-Time Updates and Usage Statistics
 
-### תיאור כללי
-מנהלים יכולים לצפות בעדכונים בזמן אמת ובסטטיסטיקות שונות.
+### General Description
+Managers can view real-time updates and various usage statistics.
 
-### תהליך
-1. היכנסו למערכת עם הרשאות מנהל.
-2. לחצו על "סטטיסטיקות".
-3. צפו בנתונים על מעורבות משתמשים, פופולריות של תוכן ועוד.
+### Process
+1. Log into the system with manager permissions.
+2. Click "Statistics".
+3. View data on user engagement, content popularity, and more.
 
-### שגיאות נפוצות
-- עיכובים בעדכון הנתונים: נסו לרענן את הדף.
+### Common Errors
+- Delays in data updates: Try refreshing the page.
 
-## ניהול חשבונות משתמש והרשאות
+## Manage User Accounts and Permissions
 
-### תיאור כללי
-מנהלים יכולים ליצור, לשנות ולמחוק חשבונות משתמש ולהגדיר הרשאות.
+### General Description
+Managers can create, modify, and delete user accounts and set permissions.
 
-### תהליך
-1. היכנסו למערכת עם הרשאות מנהל.
-2. לחצו על "ניהול משתמשים".
-3. בחרו פעולה (יצירה, שינוי, מחיקה).
-4. עדכנו את פרטי המשתמש ולחצו על "שמור".
+### Process
+1. Log into the system with manager permissions.
+2. Click "Manage Users".
+3. Select an action (create, modify, delete).
+4. Update user details and click "Save".
 
-### שגיאות נפוצות
-- שגיאות בבסיס הנתונים: נסו שוב מאוחר יותר.
+### Common Errors
+- Database errors: Try again later.
 
-## ניהול תוכן
+## Manage Content
 
-### תיאור כללי
-מנהלים מפקחים על כל התוכן שמועלה על ידי מדריכים ויכולים לערוך או להסיר תוכן לפי הצורך.
+### General Description
+Managers oversee all content uploaded by guides, and can edit or remove content as needed.
 
-### תהליך
-1. היכנסו למערכת עם הרשאות מנהל.
-2. לחצו על "ניהול תוכן".
-3. בחרו את התוכן שברצונכם לערוך או להסיר.
-4. בצעו את השינויים הנדרשים ולחצו על "שמור".
+### Process
+1. Log into the system with manager permissions.
+2. Click "Manage Content".
+3. Select the content to edit or remove.
+4. Make the necessary changes and click "Save".
 
-### שגיאות נפוצות
-- שגיאות בבסיס הנתונים: נסו שוב מאוחר יותר.
+### Common Errors
+- Database errors: Try again later.
 
-## יצירה וניהול פורום
+## Create and Manage Forum
 
-### תיאור כללי
-מנהלים מפקחים על הפורום ומבטיחים שהדיונים עומדים בכללי הקהילה.
+### General Description
+Managers oversee the forum to ensure discussions adhere to community guidelines.
 
-### תהליך
-1. היכנסו למערכת עם הרשאות מנהל.
-2. לחצו על "ניהול פורום".
-3. עברו על הדיונים והסירו תגובות לא ראויות.
-4. השתמשו בכלים לניהול הפורום כדי לשמור על סדר וארגון.
+### Process
+1. Log into the system with manager permissions.
+2. Click "Manage Forum".
+3. Review discussions and remove inappropriate posts.
+4. Use forum management tools to maintain order and organization.
 
-### שגיאות נפוצות
-- הפורום לא זמין זמנית: נסו שוב מאוחר יותר.
+### Common Errors
+- Forum temporarily unavailable: Try again later.
 
-## חיפוש
+## Search
 
-### תיאור כללי
-משתמשים יכולים לחפש תוכן או נושאים ספציפיים באתר.
+### General Description
+Users can search for specific content or topics within the website.
 
-### תהליך
-1. הזינו מילות מפתח בתיבת החיפוש.
-2. לחצו על "חפש".
-3. צפו בתוצאות החיפוש ולחצו על הפריט הרצוי לצפייה בפרטים.
+### Process
+1. Enter keywords in the search box.
+2. Click "Search".
+3. View search results and click on the desired item to view details.
 
-### שגיאות נפוצות
-- אין תוצאות: נסו לחפש במילות מפתח אחרות.
-- תיבת החיפוש לא זמינה: נסו שוב מאוחר יותר.
+### Common Errors
+- No results found: Try searching with different keywords.
+- Search box unavailable: Try again later.
 
-## דירוגים
+## Ratings
 
-### תיאור כללי
-משתמשים יכולים לדרג תכנים על מנת להעריך את איכותם ורלוונטיותם.
+### General Description
+Users can rate content to assess its quality and relevance.
 
-### תהליך
-1. היכנסו לדף התוכן.
-2. צפו בדירוג התוכן.
-3. הוסיפו את דירוגכם.
+### Process
+1. Go to the content page.
+2. View the content rating.
+3. Add your rating.
 
-### שגיאות נפוצות
-- דירוג לא נטען: נסו לרענן את הדף.
+### Common Errors
+- Rating not loading: Try refreshing the page.
 
-## כתיבת תגובה
+## Write Comment
 
-### תיאור כללי
-משתמשים יכולים לכתוב ולהעלות תגובות לתכנים.
+### General Description
+Users can write and post comments on content.
 
-### תהליך
-1. היכנסו לדף התוכן.
-2. כתבו את תגובתכם בתיבת התגובות.
-3. לחצו על "שלח".
+### Process
+1. Go to the content page.
+2. Write your comment in the comment box.
+3. Click "Submit".
 
-### שגיאות נפוצות
-- התגובה לא נשלחה: בדקו את החיבור לרשת ונסו שוב.
+### Common Errors
+- Comment not posted: Check your network connection and try again.
