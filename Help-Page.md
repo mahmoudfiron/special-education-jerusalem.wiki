@@ -2,18 +2,11 @@
 
 Welcome to the Special Education System in Jerusalem. This page will provide you with explanations of the various functions and capabilities of the system and how to use them.
 
-## Table of Contents
 
-1. [Log In/Out](#log-inout)
-2. [Upload and Edit Content](#upload-and-edit-content)
-3. [Participate in Forum](#participate-in-forum)
-4. [View Real-Time Updates and Usage Statistics](#view-real-time-updates-and-usage-statistics)
-5. [Manage User Accounts and Permissions](#manage-user-accounts-and-permissions)
-6. [Manage Content](#manage-content)
-7. [Create and Manage Forum](#create-and-manage-forum)
-8. [Search](#search)
-9. [Ratings](#ratings)
-10. [Write Comment](#write-comment)
+
+
+
+
 
 ## Log In/Out
 
