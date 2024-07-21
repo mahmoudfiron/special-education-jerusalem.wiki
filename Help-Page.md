@@ -43,12 +43,18 @@ specialeducation.org
 התחברו למערכת באמצעות שם משתמש וסיסמה.
 עברו לתפריט הראשי ובחרו באפשרות המתאימה (לדוגמה: "תחומי דעת").
 
+![a6ac3151-dcf5-472f-a12e-ab3a141bb4bd](https://github.com/user-attachments/assets/509c1fcd-521f-4a08-a308-e900449d0795)
 
 
 צעד אחר צעד למדריכים
 התחברו למערכת באמצעות שם משתמש וסיסמה.
+![a61dca14-c06e-4956-9dd4-510cfeceb0fa](https://github.com/user-attachments/assets/6a234842-1b0a-410e-841e-d9ca347cd870)
+
 עברו לתפריט הראשי ובחרו באפשרות המתאימה (לדוגמה: "תחומי דעת").
+![06fbc6b1-2467-4e09-ad64-f2d1bb60caed](https://github.com/user-attachments/assets/caebb09a-4199-4f06-91d4-9cd98eaaee3b)
+
 כתבו פוסט ולחצו על "שלח".
+![fb668660-2a55-43fd-91ca-fb41612d7fa8](https://github.com/user-attachments/assets/602c07a8-59b4-48b9-a0e3-0cfc1998bd25)
 
 
 ## שאלות נפוצות ופתרון בעיות 
