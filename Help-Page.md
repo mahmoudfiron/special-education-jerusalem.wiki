@@ -15,7 +15,8 @@
 דפדפן אינטרנט מעודכן (Google Chrome, Mozilla Firefox, Microsoft Edge).
 
 ## הוראות התקנה
-specialeducation.org
+כנס ללינק :
+https://main--stately-melba-699535.netlify.app/
 
 ## הוראות למשתמש 
 ### שימוש צעד אחר צעד למנהל
