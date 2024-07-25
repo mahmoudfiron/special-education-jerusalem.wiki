@@ -16,7 +16,7 @@
 
 ## הוראות התקנה
 כנס ללינק :
-https://main--stately-melba-699535.netlify.app/
+https://specialeducationjerusalem.space/
 
 ## הוראות למשתמש 
 ### שימוש צעד אחר צעד למנהל
