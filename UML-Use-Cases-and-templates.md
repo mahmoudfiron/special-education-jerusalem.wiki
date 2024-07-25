@@ -11,8 +11,7 @@
 
 
 
-![image](https://github.com/user-attachments/assets/3991dcbf-d7ef-4a74-ba9a-82d537703501)
-
+![image](https://github.com/user-attachments/assets/cf495ebd-918d-4cdd-827b-9b7c829aa6d4)
 
 ### Use cases: templates
 
